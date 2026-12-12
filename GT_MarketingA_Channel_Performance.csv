@@ -1,0 +1,121 @@
+Date,Market,Channel,Campaign,Spend_USD,Impressions,Clicks,Conversions,Revenue_USD,ROAS
+2026-03-02,Austin,Email,ATX-List-Launch,372.53,14673,2483,13,1393.43,3.74
+2026-03-02,Austin,Facebook,ATX-Launch-Social,1377.97,67226,725,37,2971.76,2.16
+2026-03-02,Austin,Google Ads,ATX-Search-Brand,1655.56,35375,534,91,7578.79,4.58
+2026-03-02,Austin,Instagram,ATX-Launch-Social,2208.20,58523,920,121,11479.06,5.20
+2026-03-03,Austin,Email,ATX-List-Launch,380.97,21587,2539,16,1502.31,3.94
+2026-03-03,Austin,Facebook,ATX-Launch-Social,1035.66,39436,545,29,2657.34,2.57
+2026-03-03,Austin,Google Ads,ATX-Search-Brand,1715.56,58524,553,80,7541.08,4.40
+2026-03-03,Austin,Instagram,ATX-Launch-Social,2448.91,85305,1020,101,11730.40,4.79
+2026-03-04,Austin,Email,ATX-List-Launch,378.88,14238,2525,14,1422.05,3.75
+2026-03-04,Austin,Facebook,ATX-Launch-Social,1303.81,48383,686,29,3206.51,2.46
+2026-03-04,Austin,Google Ads,ATX-Search-Brand,1926.77,59655,621,94,7890.84,4.10
+2026-03-04,Austin,Instagram,ATX-Launch-Social,2144.54,61353,893,116,11697.34,5.45
+2026-03-05,Austin,Email,ATX-List-Launch,398.56,25969,2657,12,1500.42,3.76
+2026-03-05,Austin,Facebook,ATX-Launch-Social,1159.91,44464,610,40,2984.36,2.57
+2026-03-05,Austin,Google Ads,ATX-Search-Brand,1763.02,27023,568,59,7560.33,4.29
+2026-03-05,Austin,Instagram,ATX-Launch-Social,2212.74,86790,921,145,10817.12,4.89
+2026-03-06,Austin,Email,ATX-List-Launch,430.09,22520,2867,22,1678.27,3.90
+2026-03-06,Austin,Facebook,ATX-Launch-Social,1247.74,58497,656,33,3023.55,2.42
+2026-03-06,Austin,Google Ads,ATX-Search-Brand,1645.20,64680,530,68,7313.81,4.45
+2026-03-06,Austin,Instagram,ATX-Launch-Social,2593.25,68694,1080,100,12167.69,4.69
+2026-03-07,Austin,Email,ATX-List-Launch,388.28,15542,2588,20,1410.28,3.63
+2026-03-07,Austin,Facebook,ATX-Launch-Social,685.41,26115,360,16,2098.08,3.06
+2026-03-07,Austin,Google Ads,ATX-Search-Brand,1208.94,22243,389,51,6160.52,5.10
+2026-03-07,Austin,Instagram,ATX-Launch-Social,1565.08,46552,652,120,9973.63,6.37
+2026-03-08,Austin,Email,ATX-List-Launch,424.62,24433,2830,18,1634.26,3.85
+2026-03-08,Austin,Facebook,ATX-Launch-Social,853.62,36456,449,37,2588.47,3.03
+2026-03-08,Austin,Google Ads,ATX-Search-Brand,1295.83,23594,418,75,6425.94,4.96
+2026-03-08,Austin,Instagram,ATX-Launch-Social,1596.36,48478,665,78,9470.82,5.93
+2026-03-09,Austin,Email,ATX-List-Launch,210.40,7999,1402,9,827.23,3.93
+2026-03-09,Austin,Facebook,ATX-Launch-Social,822.66,26577,432,23,2436.34,2.96
+2026-03-09,Austin,Google Ads,ATX-Search-Brand,1120.32,23320,361,63,5883.49,5.25
+2026-03-09,Austin,Instagram,ATX-Launch-Social,1450.07,54052,604,106,9399.98,6.48
+2026-03-10,Austin,Email,ATX-List-Launch,209.81,8014,1398,10,828.41,3.95
+2026-03-10,Austin,Facebook,ATX-Launch-Social,710.18,20708,373,21,2187.23,3.08
+2026-03-10,Austin,Google Ads,ATX-Search-Brand,1318.88,23622,425,72,6645.86,5.04
+2026-03-10,Austin,Instagram,ATX-Launch-Social,1836.83,43182,765,123,10261.80,5.59
+2026-03-11,Austin,Email,ATX-List-Launch,198.67,7986,1324,8,792.85,3.99
+2026-03-11,Austin,Facebook,ATX-Launch-Social,773.02,25608,406,25,2409.00,3.12
+2026-03-11,Austin,Google Ads,ATX-Search-Brand,1032.53,21026,333,48,5149.07,4.99
+2026-03-11,Austin,Instagram,ATX-Launch-Social,1730.69,49397,721,128,10364.79,5.99
+2026-03-12,Austin,Email,ATX-List-Launch,258.69,11205,1724,13,1088.42,4.21
+2026-03-12,Austin,Facebook,ATX-Launch-Social,435.91,27016,229,13,1455.70,3.34
+2026-03-12,Austin,Google Ads,ATX-Search-Brand,605.99,11406,195,37,3559.98,5.87
+2026-03-12,Austin,Instagram,ATX-Launch-Social,818.93,17555,341,77,5787.42,7.07
+2026-03-13,Austin,Email,ATX-List-Launch,215.81,10074,1438,7,872.52,4.04
+2026-03-13,Austin,Facebook,ATX-Launch-Social,402.97,10003,212,12,1425.60,3.54
+2026-03-13,Austin,Google Ads,ATX-Search-Brand,518.06,8278,167,34,3041.95,5.87
+2026-03-13,Austin,Instagram,ATX-Launch-Social,831.80,34958,346,65,5822.56,7.00
+2026-03-14,Austin,Email,ATX-List-Launch,243.70,15242,1624,13,1034.88,4.25
+2026-03-14,Austin,Facebook,ATX-Launch-Social,376.56,24150,198,14,1285.67,3.41
+2026-03-14,Austin,Google Ads,ATX-Search-Brand,644.76,17647,207,46,3632.97,5.63
+2026-03-14,Austin,Instagram,ATX-Launch-Social,744.56,16629,310,55,5829.49,7.83
+2026-03-15,Austin,Email,ATX-List-Launch,254.30,13814,1695,11,1034.64,4.07
+2026-03-15,Austin,Facebook,ATX-Launch-Social,358.61,14807,188,14,1331.05,3.71
+2026-03-15,Austin,Google Ads,ATX-Search-Brand,556.52,11383,179,38,3314.89,5.96
+2026-03-15,Austin,Instagram,ATX-Launch-Social,845.04,16747,352,66,5909.48,6.99
+2026-03-16,Austin,Email,ATX-List-Launch,252.61,11441,1684,13,1052.27,4.17
+2026-03-16,Austin,Facebook,ATX-Launch-Social,447.55,15874,235,17,1609.00,3.60
+2026-03-16,Austin,Google Ads,ATX-Search-Brand,680.44,11441,219,44,4043.30,5.94
+2026-03-16,Austin,Instagram,ATX-Launch-Social,885.62,38701,369,66,6160.84,6.96
+2026-03-17,Austin,Email,ATX-List-Launch,210.26,11259,1401,7,909.08,4.32
+2026-03-17,Austin,Facebook,ATX-Launch-Social,335.36,8524,176,14,1140.29,3.40
+2026-03-17,Austin,Google Ads,ATX-Search-Brand,663.08,21862,213,43,3776.98,5.70
+2026-03-17,Austin,Instagram,ATX-Launch-Social,745.70,16778,310,59,5356.21,7.18
+2026-03-18,Austin,Email,ATX-List-Launch,227.27,13024,1515,9,971.44,4.27
+2026-03-18,Austin,Facebook,ATX-Launch-Social,449.05,18803,236,19,1533.65,3.42
+2026-03-18,Austin,Google Ads,ATX-Search-Brand,587.20,11080,189,30,3272.11,5.57
+2026-03-18,Austin,Instagram,ATX-Launch-Social,735.22,17479,306,60,5454.61,7.42
+2026-03-19,Austin,Email,ATX-List-Launch,242.11,12402,1614,10,985.70,4.07
+2026-03-19,Austin,Facebook,ATX-Launch-Social,410.56,18283,216,16,1443.70,3.52
+2026-03-19,Austin,Google Ads,ATX-Search-Brand,518.54,9485,167,38,2862.86,5.52
+2026-03-19,Austin,Instagram,ATX-Launch-Social,825.38,22348,343,51,5785.61,7.01
+2026-03-20,Austin,Email,ATX-List-Launch,202.23,10729,1348,6,800.37,3.96
+2026-03-20,Austin,Facebook,ATX-Launch-Social,371.38,15287,195,15,1234.40,3.32
+2026-03-20,Austin,Google Ads,ATX-Search-Brand,541.14,9437,174,32,3163.45,5.85
+2026-03-20,Austin,Instagram,ATX-Launch-Social,733.03,22681,305,55,5138.54,7.01
+2026-03-21,Austin,Email,ATX-List-Launch,250.14,10367,1667,11,984.17,3.93
+2026-03-21,Austin,Facebook,ATX-Launch-Social,363.09,10353,191,13,1238.83,3.41
+2026-03-21,Austin,Google Ads,ATX-Search-Brand,689.78,11879,222,40,3736.03,5.42
+2026-03-21,Austin,Instagram,ATX-Launch-Social,801.24,22563,333,47,5755.76,7.18
+2026-03-22,Austin,Email,ATX-List-Launch,245.92,9495,1639,10,1014.08,4.12
+2026-03-22,Austin,Facebook,ATX-Launch-Social,207.13,5032,109,9,735.42,3.55
+2026-03-22,Austin,Google Ads,ATX-Search-Brand,319.48,4811,103,20,1942.67,6.08
+2026-03-22,Austin,Instagram,ATX-Launch-Social,405.69,8124,169,36,3197.87,7.88
+2026-03-23,Austin,Email,ATX-List-Launch,196.81,7803,1312,8,831.40,4.22
+2026-03-23,Austin,Facebook,ATX-Launch-Social,224.12,7633,117,6,796.68,3.55
+2026-03-23,Austin,Google Ads,ATX-Search-Brand,354.97,7522,114,19,2252.59,6.35
+2026-03-23,Austin,Instagram,ATX-Launch-Social,376.75,10946,156,32,2825.82,7.50
+2026-03-24,Austin,Email,ATX-List-Launch,205.52,8221,1370,7,890.28,4.33
+2026-03-24,Austin,Facebook,ATX-Launch-Social,191.85,5948,100,7,740.37,3.86
+2026-03-24,Austin,Google Ads,ATX-Search-Brand,360.43,7254,116,22,2256.52,6.26
+2026-03-24,Austin,Instagram,ATX-Launch-Social,415.19,18066,172,39,3474.98,8.37
+2026-03-25,Austin,Email,ATX-List-Launch,212.43,12521,1416,9,912.23,4.29
+2026-03-25,Austin,Facebook,ATX-Launch-Social,187.25,4561,98,6,702.31,3.75
+2026-03-25,Austin,Google Ads,ATX-Search-Brand,298.12,5312,96,15,1733.87,5.82
+2026-03-25,Austin,Instagram,ATX-Launch-Social,477.55,12151,198,40,3557.71,7.45
+2026-03-26,Austin,Email,ATX-List-Launch,242.72,11099,1618,7,952.36,3.92
+2026-03-26,Austin,Facebook,ATX-Launch-Social,235.77,5995,124,9,877.37,3.72
+2026-03-26,Austin,Google Ads,ATX-Search-Brand,338.45,5953,109,23,1963.20,5.80
+2026-03-26,Austin,Instagram,ATX-Launch-Social,442.19,12124,184,44,3484.36,7.88
+2026-03-27,Austin,Email,ATX-List-Launch,202.55,8009,1350,7,850.90,4.20
+2026-03-27,Austin,Facebook,ATX-Launch-Social,178.83,8621,94,7,712.54,3.98
+2026-03-27,Austin,Google Ads,ATX-Search-Brand,324.44,8671,104,24,1984.21,6.12
+2026-03-27,Austin,Instagram,ATX-Launch-Social,397.98,7988,165,33,3334.65,8.38
+2026-03-28,Austin,Email,ATX-List-Launch,224.82,11778,1498,10,889.37,3.96
+2026-03-28,Austin,Facebook,ATX-Launch-Social,211.27,7491,111,7,769.86,3.64
+2026-03-28,Austin,Google Ads,ATX-Search-Brand,328.28,6172,105,18,1898.04,5.78
+2026-03-28,Austin,Instagram,ATX-Launch-Social,377.60,19138,157,36,3113.72,8.25
+2026-03-29,Austin,Email,ATX-List-Launch,245.59,11793,1637,9,1035.35,4.22
+2026-03-29,Austin,Facebook,ATX-Launch-Social,229.73,6605,120,9,878.91,3.83
+2026-03-29,Austin,Google Ads,ATX-Search-Brand,306.69,4711,98,20,1781.02,5.81
+2026-03-29,Austin,Instagram,ATX-Launch-Social,383.07,8875,159,28,3190.65,8.33
+2026-03-30,Austin,Email,ATX-List-Launch,218.40,9664,1456,9,881.95,4.04
+2026-03-30,Austin,Facebook,ATX-Launch-Social,197.96,8534,104,9,726.71,3.67
+2026-03-30,Austin,Google Ads,ATX-Search-Brand,313.80,5159,101,18,1839.24,5.86
+2026-03-30,Austin,Instagram,ATX-Launch-Social,500.32,12841,208,55,4099.29,8.19
+2026-03-31,Austin,Email,ATX-List-Launch,255.31,14063,1702,9,1019.08,3.99
+2026-03-31,Austin,Facebook,ATX-Launch-Social,215.09,9203,113,8,799.29,3.72
+2026-03-31,Austin,Google Ads,ATX-Search-Brand,367.22,12338,118,22,2194.42,5.98
+2026-03-31,Austin,Instagram,ATX-Launch-Social,470.46,12740,196,53,3757.83,7.99
