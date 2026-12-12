@@ -22,7 +22,7 @@ AI made this chart. My part was knowing which number it had to show, catching th
 
 | Step | What it is | Open |
 |---|---|---|
-| **HW#5** | Two page short executive brief for Marcus (CEO) and Jennifer (CFO). The whole quarter as one story. |Executive brief](HW5_Executive_Brief.pdf) |
+| **HW#5** | Short executive brief for Marcus (CEO) and Jennifer (CFO). The whole quarter as one story. | [Executive brief](HW5_Executive_Brief.pdf) |
 | **HW#1** | Functional Brief: how Marketing works today and where AI could help | [Functional Brief](HW1_Functional_Brief_Marketing.pdf) |
 | **HW#2** | Document Intelligence: what five marketing documents agree and disagree on | [Document synthesis](HW2_Marketing_Document_Synthesis.pdf) |
 | **HW#3** | Data Intelligence: cleaning 120 rows of Austin launch data and finding the number that misleads | [Recommendation](HW3_Executive_Recommendation.pdf) and [workbook](HW3_Analysis_Workbook.xlsx) |
