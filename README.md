@@ -35,7 +35,7 @@ AI made this chart. My part was knowing which number it had to show, catching th
 
 1. **The problem (HW#1).** Marketing builds its weekly channel recap by hand. Out of four AI opportunities we ranked, I built #2: the weekly channel recap from the Marketing A file.
 2. **The documents (HW#2).** The draft Denver plan put 75% of paid social on Instagram. The documents themselves warned that returns soften as spend rises, and $4,800 of the plan had no explanation.
-3. **The numbers (HW#3).** Instagram's 6.20 is a true month average, but its return fell at every step up in daily spend, from $8.01 to $4.99. Averaging the daily column instead would have shown 6.91, an even bigger overstatement.
+3. **The numbers (HW#3).** Instagram's $6.20 is a true month average, but its return fell at every step up in daily spend, from $8.01 to $4.99. Averaging the daily column instead would have shown 6.91, an even bigger overstatement.
 4. **The assistant (HW#4).** A ChatGPT Edu project a marketer runs with one question. It labels every figure Verified, Calculated or Unverified, names its source, and never moves money.
 5. **The brief (HW#5).** One recommendation, the limits we are not hiding, and what we still need from GreenThreads.
 
