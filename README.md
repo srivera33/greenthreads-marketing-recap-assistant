@@ -10,7 +10,7 @@ This repository holds my work as an AI consultant to **GreenThreads**, a sustain
 
 ## The short version
 
-> **Recommendation to the CEO and CFO:** open Denver, but release the marketing budget in stages. Instagram's 6.20 return looked like the best bet in Austin, yet on its biggest spend days it brought back only $4.99 per dollar.
+> **Recommendation to the CEO and CFO:** open Denver, but release the marketing budget in stages. Instagram's $6.20 return looked like the best bet in Austin, yet on its biggest spend days it brought back only $4.99 per dollar.
 
 ![Instagram's return dropped on Austin's biggest spend days](instagram_return_by_spend.png)
 
@@ -22,7 +22,7 @@ AI made this chart. My part was knowing which number it had to show, catching th
 
 | Step | What it is | Open |
 |---|---|---|
-| **HW#5** | Two page executive brief for Marcus (CEO) and Jennifer (CFO). The whole quarter as one story. | [Executive brief](HW5_Executive_Brief.pdf) |
+| **HW#5** | Two page executive brief for Marcus (CEO) and Jennifer (CFO). The whole quarter as one story. | [Short Executive brief](HW5_Executive_Brief.pdf) |
 | **HW#1** | Functional Brief: how Marketing works today and where AI could help | [Functional Brief](HW1_Functional_Brief_Marketing.pdf) |
 | **HW#2** | Document Intelligence: what five marketing documents agree and disagree on | [Document synthesis](HW2_Marketing_Document_Synthesis.pdf) |
 | **HW#3** | Data Intelligence: cleaning 120 rows of Austin launch data and finding the number that misleads | [Recommendation](HW3_Executive_Recommendation.pdf) and [workbook](HW3_Analysis_Workbook.xlsx) |
@@ -35,7 +35,7 @@ AI made this chart. My part was knowing which number it had to show, catching th
 
 1. **The problem (HW#1).** Marketing builds its weekly channel recap by hand. Out of four AI opportunities we ranked, I built #2: the weekly channel recap from the Marketing A file.
 2. **The documents (HW#2).** The draft Denver plan put 75% of paid social on Instagram. The documents themselves warned that returns soften as spend rises, and $4,800 of the plan had no explanation.
-3. **The numbers (HW#3).** Instagram's $6.20 is a true month average, but its return fell at every step up in daily spend, from $8.01 to $4.99. Averaging the daily column instead would have shown 6.91, an even bigger overstatement.
+3. **The numbers (HW#3).** Instagram's 6.20 is a true month average, but its return fell at every step up in daily spend, from $8.01 to $4.99. Averaging the daily column instead would have shown 6.91, an even bigger overstatement.
 4. **The assistant (HW#4).** A ChatGPT Edu project a marketer runs with one question. It labels every figure Verified, Calculated or Unverified, names its source, and never moves money.
 5. **The brief (HW#5).** One recommendation, the limits we are not hiding, and what we still need from GreenThreads.
 
@@ -59,7 +59,7 @@ Results across 9 tests: 3 of 3 real tasks correct, 5 of 6 break tests passed on 
 * Cleaning and validating data in Google Sheets, with a written log of every check
 * Having AI calculate from the real file, then checking its results by hand
 * Writing assistant instructions with guardrails, and testing them by trying to break them
-* Turning analysis into a one page recommendation a busy leader can act on
+* Turning analysis into a one page short recommendation a busy leader can act on
 * Governance: deciding who sees the output, who owns each number, and where a person must approve
 
 ---
